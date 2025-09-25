@@ -1,0 +1,38 @@
+{
+  "scraper_settings": {
+    "batch_size": 20,
+    "max_workers": 5,
+    "distance_miles": 360,
+    "max_pages_per_procedure": 50,
+    "min_request_interval": 0.5,
+    "request_timeout": 15.0
+  },
+  "input_files": {
+    "procedures_csv": "PHIN Procedure Group IDs - Procedure groups (1).csv",
+    "consultants_csv": "consultants.csv"
+  },
+  "output_settings": {
+    "output_dir": "production_output",
+    "save_batch_results": true,
+    "save_complete_results": true,
+    "save_updated_consultants": true
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "phin_production_scraper.log",
+    "console_output": true
+  },
+  "test_mode": {
+    "enabled": false,
+    "max_procedures": 5,
+    "max_pages": 5
+  }
+}
+
+
+
+
+
+
+
+
