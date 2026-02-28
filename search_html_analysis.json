@@ -1,0 +1,55 @@
+{
+  "test_timestamp": "2025-09-23 20:20:12",
+  "tested_procedure_id": 7,
+  "basic_search": {
+    "status": 200,
+    "response_size": 47618,
+    "consultants_found": 2,
+    "consultants": [
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      }
+    ],
+    "ajax_endpoints_found": [
+      "https:\\u002F\\u002Fwww.googletagmanager.com\\u002Fgtm.js?id=GTM-NPNDRQK&gtm_auth=xYJJMPjQHrxDB3koIBM5ow&gtm_preview=env-1&gtm_cookies_win=x"
+    ]
+  },
+  "pagination_test": {
+    "procedure_id": 7,
+    "pages_tested": 3,
+    "total_consultants": 6,
+    "consultants": [
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      },
+      {
+        "name": "Surgery: Breast related procedures"
+      }
+    ]
+  },
+  "ajax_test": {
+    "ajax_endpoints_found": [
+      "https:\\u002F\\u002Fwww.googletagmanager.com\\u002Fgtm.js?id=GTM-NPNDRQK&gtm_auth=xYJJMPjQHrxDB3koIBM5ow&gtm_preview=env-1&gtm_cookies_win=x"
+    ],
+    "endpoint_tests": {
+      "https:\\u002F\\u002Fwww.googletagmanager.com\\u002Fgtm.js?id=GTM-NPNDRQK&gtm_auth=xYJJMPjQHrxDB3koIBM5ow&gtm_preview=env-1&gtm_cookies_win=x": {
+        "error": "Invalid URL 'https:\\\\u002F\\\\u002Fwww.googletagmanager.com\\\\u002Fgtm.js?id=GTM-NPNDRQK&gtm_auth=xYJJMPjQHrxDB3koIBM5ow&gtm_preview=env-1&gtm_cookies_win=x': No host supplied"
+      }
+    }
+  }
+}

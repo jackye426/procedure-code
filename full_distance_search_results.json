@@ -1,0 +1,54 @@
+{
+  "procedure_results": {
+    "procedure_7": {
+      "procedure_id": 7,
+      "total_available": 0,
+      "consultants_found": 0,
+      "consultants": []
+    },
+    "procedure_46": {
+      "procedure_id": 46,
+      "total_available": 0,
+      "consultants_found": 0,
+      "consultants": []
+    },
+    "procedure_47": {
+      "procedure_id": 47,
+      "total_available": 0,
+      "consultants_found": 0,
+      "consultants": []
+    }
+  },
+  "total_consultants": 0,
+  "unique_consultant_ids": [],
+  "efficiency_metrics": {},
+  "unique_consultant_count": 0,
+  "efficiency_analysis": {
+    "current_approach": {
+      "total_consultants": 13487,
+      "procedure_ids_tested": 500,
+      "total_requests": 6743500,
+      "estimated_time_hours": 1873.1944444444443,
+      "successful_requests": 134870
+    },
+    "search_approach": {
+      "procedures_tested": 3,
+      "total_requests": 15,
+      "estimated_time_hours": 0.004166666666666667,
+      "consultants_found": 0,
+      "unique_consultants": 0,
+      "average_consultants_per_procedure": 0.0
+    },
+    "projected_full_coverage": {
+      "estimated_procedures": 1000,
+      "estimated_total_consultants": 0.0,
+      "estimated_total_requests": 25000,
+      "estimated_time_hours": 6.944444444444445
+    },
+    "efficiency_improvement": {
+      "request_reduction_factor": 449566.6666666667,
+      "time_savings_hours": 1873.1902777777777,
+      "coverage_ratio": 0.0
+    }
+  }
+}

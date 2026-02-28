@@ -1,0 +1,825 @@
+1,Epidural injection,Yes
+3,Carpal tunnel release,Yes
+4,Cubital tunnel release,Yes
+5,Mastectomy,Yes
+6,Partial mastectomy,Yes
+7,Breast implants,Yes
+8,Revision of breast enlargement or reduction,Yes
+9,Breast enlargement,Yes
+10,Breast lift - mastopexy,Yes
+11,Breast reduction,Yes
+13,Eyelid lift - blepharoplasty,Yes
+14,Eyelid reconstruction,Yes
+15,Eyelid entropion and ectropion repair,Yes
+16,Eyelid lift for ptosis,Yes
+17,Cataract surgery,Yes
+18,Injection into vitreous body,Yes
+19,Ear canal surgery,Yes
+20,Grommet insertion,Yes
+22,Septoplasty,Yes
+23,Nasal turbinate procedure,Yes
+25,Rhinoplasty,Yes
+26,Nasal polyp removal,Yes
+27,Sinus procedure,Yes
+28,Adenoidectomy,Yes
+29,Nasal endoscopy - diagnostic,Yes
+30,Laryngeal endoscopy - therapeutic,Yes
+31,Laryngeal endoscopy - diagnostic,Yes
+32,Bronchoscopy - diagnostic,Yes
+33,Lip lesion removal,Yes
+34,Implantation of tooth,Yes
+35,Extraction of wisdom teeth,Yes
+36,Tooth or teeth extraction (excluding wisdom teeth),Yes
+37,Tonsillectomy,Yes
+38,Submandibular and sublingual gland removal,Yes
+39,Parotid gland removal,Yes
+42,Weight loss surgery - gastric band maintenance,Yes
+43,Weight loss surgery - gastric banding,Yes
+46,Colonoscopy - therapeutic,Yes
+47,Colonoscopy - diagnostic,Yes
+48,Sigmoidoscopy - therapeutic,Yes
+49,Sigmoidoscopy - diagnostic,Yes
+50,Rectal prolapse repair (perineal),Yes
+51,Rectum examination under anaesthesia,Yes
+52,Anal lesion removal,Yes
+53,Haemorrhoid surgical removal,Yes
+54,"Haemorrhoid banding, injections and cryotherapy",Yes
+55,Anal fistula procedure,Yes
+56,Pilonidal sinus removal,Yes
+57,Gallbladder surgery - open cholecystectomy,Yes
+58,Coronary Artery Bypass Graft (CABG),Yes
+59,"Pacemaker - insertion, removal or attention",Yes
+60,Coronary angiography,Yes
+61,PCI (Percutaneous Coronary Intervention) - Stent Insertion,Yes
+62,Varicose vein combined treatments,Yes
+63,Varicose vein surgery,Yes
+64,Varicose vein sclerotherapy,Yes
+65,Varicose vein laser ablation,Yes
+66,Varicose vein radiofrequency ablation,Yes
+67,Kidney stone treatment via ureteroscopy,Yes
+68,Bladder lesion treatment,Yes
+69,Bladder tumour resection (TURBT),Yes
+70,Bladder examination via cystoscopy,Yes
+71,Bladder injections,Yes
+72,Stress incontinence surgery,Yes
+73,Transurethral resection of the prostate (TURP),Yes
+74,Prostate needle biopsy,Yes
+75,Urethral stricture dilation,Yes
+76,Ureteral stricture repair,Yes
+77,Removal of testicle - orchidectomy,Yes
+78,Hydrocele repair,Yes
+79,Epididymal surgery,Yes
+80,Vasectomy,Yes
+81,Vasectomy reversal,Yes
+82,Penile surgery,Yes
+83,Circumcision,Yes
+84,Subacromial joint decompression,Yes
+85,Labiaplasty,Yes
+86,Vaginal prolapse repair,Yes
+87,Cervix lesion treatment,Yes
+88,Hysterectomy - abdominal,Yes
+89,Fibroid surgery (myomectomy),Yes
+90,D&C (dilation and curettage),Yes
+91,Evacuation of retained products of conception (ERPC),Yes
+92,Removal of coil (IUD),Yes
+93,Introduction of coil (IUD),Yes
+94,In vitro fertilisation (IVF) - embryo insertion,Yes
+95,Intrauterine insemination (IUI),Yes
+96,Endometrium ablation,Yes
+97,Hysteroscopy - therapeutic,Yes
+98,Hysteroscopy - diagnostic,Yes
+99,Fallopian tube and / or ovary removal,Yes
+101,Ovarian lesion treatment - open,Yes
+102,In vitro fertilisation (IVF) - egg harvest,Yes
+103,Caesarean section (c-section),Yes
+104,Brow lift,Yes
+105,Face lift,Yes
+106,Tummy tuck - abdominoplasty,Yes
+107,Skin lesion removal,Yes
+108,Skin resurfacing,Yes
+109,Liposuction,Yes
+110,Surgical nail removal,Yes
+111,Inguinal hernia repair,Yes
+112,Umbilical hernia repair,Yes
+113,Incisional hernia repair,Yes
+114,Ventral hernia repair,Yes
+115,Abdominal adhesion surgery - keyhole,Yes
+116,Dupuytren's contracture surgery,Yes
+119,Dupuytren's contracture surgery (revision),Yes
+120,Ganglion excision - foot and knee,Yes
+121,Bursa surgical removal,Yes
+122,Bursa injection,Yes
+123,Trigger finger release,Yes
+124,Shoulder rotator cuff repair,Yes
+127,Spinal facet joint denervation,Yes
+128,Spinal facet joint injection,Yes
+129,Forefoot reconstruction (complex),Yes
+130,Hindfoot reconstruction,Yes
+131,Forefoot reconstruction (simple),Yes
+132,Removal of metalwork from bone,Yes
+133,Hip replacement (primary),Yes
+134,Hip replacement (revision),Yes
+135,Knee replacement (primary),Yes
+136,Knee replacement (revision),Yes
+138,Great toe fusion,Yes
+140,Knee ligament reconstruction,Yes
+141,Frozen shoulder release,Yes
+142,Tennis elbow release,Yes
+143,Bunion correction,Yes
+144,Knee arthroscopy,Yes
+146,Joint injections for pain,Yes
+147,Manipulation of joint,Yes
+148,Shoulder replacement (primary),Yes
+150,Therapeutics - chemotherapy,Yes
+151,Thyroidectomy,Yes
+152,Therapeutics - external radiotherapy,No
+153,Kidney removal - nephrectomy,Yes
+154,Kidney stone treatment via ultrasound,Yes
+155,Cardioversion,Yes
+156,Hip arthroscopy,Yes
+157,Shoulder arthroscopy,Yes
+158,Ankle arthroscopy,Yes
+159,Elbow arthroscopy,Yes
+160,Wrist arthroscopy,Yes
+161,Foot arthroscopy,Yes
+162,Correction of squint,Yes
+163,Prostate removal - prostatectomy,Yes
+164,Gallbladder surgery - keyhole cholecystectomy,Yes
+165,Hysterectomy - abdominal keyhole,Yes
+166,Inguinal hernia repair - keyhole,Yes
+167,Hysterectomy - vaginal,Yes
+168,Ankle ligament reconstruction,Yes
+169,Ankle replacement (primary),Yes
+170,Ankle replacement (revision),Yes
+174,Prepuceplasty for phimosis,Yes
+175,Debridement of joint,Yes
+176,Elbow replacement (primary),Yes
+177,Elbow replacement (revision),Yes
+178,Excision of lesion of breast - lumpectomy,Yes
+180,Weight loss surgery - gastric stapling,Yes
+181,Recurrent incisional hernia repair,Yes
+182,Knee replacement (primary - unicompartmental),Yes
+183,Recurrent inguinal hernia repair - keyhole,Yes
+184,Metatarsal osteotomy,Yes
+185,Ovarian lesion treatment - keyhole,Yes
+186,Partial excision of breast - wide local excision,Yes
+187,Scar revision,Yes
+188,Recurrent inguinal hernia repair,Yes
+190,External nose lesion removal,Yes
+191,Spinal nerve root procedure,Yes
+192,Recurrent umbilical hernia repair ,Yes
+193,Recurrent ventral hernia repair,Yes
+194,Breast reconstruction,Yes
+196,Breast nipple surgery,Yes
+197,Percutaneous nephrolithotomy (PCNL),Yes
+198,Bladder removal - cystectomy,Yes
+199,Urethra repair - urethroplasty,Yes
+200,Weight loss surgery - gastrectomy,Yes
+201,Weight loss surgery - bypass operation,Yes
+202,Weight loss surgery - gastric balloon,Yes
+203,Mitral valve repair / replacement,Yes
+204,Aortic valve repair / replacement,Yes
+205,Elective aortic aneurysm repair,Yes
+206,Carotid endarterectomy,Yes
+207,Shoulder replacement (revision),Yes
+208,Breast duct surgery,Yes
+209,Therapeutics - brachytherapy / internal radiotherapy,Yes
+210,Spinal decompression (lumbar),Yes
+212,Spinal decompression (revision lumbar),Yes
+213,Spinal decompression (cervical),Yes
+214,Spinal decompression (revision cervical),Yes
+216,Spine manipulation,Yes
+220,Removal of spinal instrumentation or fixation,Yes
+221,Spinal fusion (lumbar / thoracic),Yes
+222,Spinal fusion (cervical),Yes
+223,Spinal fusion (revision),Yes
+224,Spinal disc replacement (thoracic),Yes
+225,Spinal deformity correction (scoliosis),Yes
+226,Spinal spacer insertion,Yes
+227,Knee osteotomy,Yes
+235,Shoulder stabilisation,Yes
+236,Sternoclavicular joint stabilisation,Yes
+237,Acromioclavicular joint stabilisation,Yes
+239,Sternoclavicular joint decompression,Yes
+240,Shoulder slap repair,Yes
+251,Shoulder replacement (primary - reverse polarity),Yes
+252,Shoulder replacement (revision - reverse polarity),Yes
+260,Elbow stabilisation,Yes
+262,Elbow decompression,Yes
+267,Lesser toe fusion,Yes
+268,Spinal fusion (anterior cervical),Yes
+269,Spinal decompression (posterior cervical),Yes
+270,Cervical corpectomy,Yes
+271,Cranio-cervical decompression,Yes
+272,Spinal fusion (revision anterior cervical),Yes
+273,Spinal decompression (revision posterior cervical),Yes
+274,Spinal decompression (thoracic),Yes
+275,Spinal decompression (revision thoracic),Yes
+276,Spinal fusion (revision lumbar),Yes
+277,Spinal decompression (lumbar/thoracic),Yes
+278,Spinal decompression (revision lumbar/thoracic),Yes
+279,Spinal fusion (lumbar),Yes
+280,Spinal disc replacement (cervical),Yes
+281,Spinal disc replacement (lumbar),Yes
+282,Spinal fusion (cervical C1/C2),Yes
+283,Spinal fusion (posterior cervical),Yes
+284,Spinal fusion (cranio-cervical),Yes
+285,Vulvectomy,Yes
+286,ERCP - therapeutic,Yes
+287,PEG insertion,Yes
+288,Upper GI endoscopy - diagnostic,Yes
+289,Ascitic drain,Yes
+290,Rigid sigmoidoscopy - therapeutic,Yes
+291,Umbilical hernia repair - keyhole,Yes
+292,Recurrent umbilical hernia repair - keyhole ,Yes
+293,Incisional hernia repair - keyhole,Yes
+294,Recurrent incisional hernia repair - keyhole,Yes
+295,Ventral hernia repair - keyhole,Yes
+296,Recurrent ventral hernia repair - keyhole,Yes
+297,Femoral hernia repair,Yes
+298,Recurrent femoral hernia repair,Yes
+299,Anal fissure procedure,Yes
+300,Right hemicolectomy,Yes
+301,Right hemicolectomy - keyhole,Yes
+302,Pericardial drainage,Yes
+303,Structural Heart Procedure - Septal Defect,Yes
+305,Mitral Valve Valvuloplasty,Yes
+306,TAVI (Transcatheter Aortic Valve Implantation),Yes
+307,Tricuspid Valve Valvuloplasty,Yes
+308,Pulmonary Valve Valvuloplasty,Yes
+309,Heart Assist Devices,Yes
+310,Cardiac ablation,Yes
+311,"Implantable cardioverter defibrillator - insertion, renewal or attention",Yes
+315,Small bowel removal,Yes
+316,Small bowel removal - keyhole,Yes
+319,Rectal lesion removal,Yes
+320,Rectal lesion removal - keyhole,Yes
+321,Left hemicolectomy,Yes
+322,Left hemicolectomy - keyhole,Yes
+323,Ileostomy formation,Yes
+324,Colostomy formation,Yes
+325,Ileostomy closure,Yes
+326,Colostomy closure,Yes
+327,Hysterectomy - keyhole vaginal,Yes
+427,Spinal biopsy,Yes
+428,Spinal decompression (revision),Yes
+429,Spinal fracture decompression,Yes
+430,Spinal column lesion excision,Yes
+431,Spinal bone graft,Yes
+432,Spinal stabilisation,Yes
+433,Anal procedure,Yes
+434,Diagnostics - CT scan,No
+435,Diagnostics - transthoracic echo,No
+436,Diagnostics - transoesophageal echo,No
+437,Diagnostics - MRI ,No
+438,Diagnostics - X-ray,No
+439,Diagnostics - ultrasound,No
+440,Diagnostics - nuclear medicine,No
+441,Urethral catheterisation,No
+442,Therapeutics - intravenous drug infusion,No
+443,Therapeutics - intramuscular injection,No
+444,Therapeutics - drug therapy,No
+445,Diagnostics - blood test,No
+446,Therapeutics - blood product transfusion,No
+447,Neck of femur fracture repair,Yes
+448,Hip dislocation reduction,Yes
+449,Hip joint manipulation,Yes
+450,Head of femur replacement,Yes
+451,Head of femur replacement (revision),Yes
+452,Excision foot bone,Yes
+454,Toe joint replacement,Yes
+455,Toe soft tissue operation,Yes
+457,Correction of congenital foot abnormality,Yes
+458,Shoulder reconstruction,Yes
+459,Sternoclavicular joint arthroscopy,Yes
+460,Acromioclavicular joint arthroscopy,Yes
+461,Acromioclavicular joint decompression,Yes
+462,Knee replacement (primary - patellofemoral),Yes
+463,Open operation on semilunar cartilage (knee),Yes
+464,Wrist tendon release,Yes
+465,Release nerve at wrist,Yes
+466,Ganglion excision - wrist and hand,Yes
+468,Hand reconstruction,Yes
+469,Removal carpal bones,Yes
+470,Hand amputation,Yes
+471,Thumb/finger amputation,Yes
+472,Congenital deformity of hand repair,Yes
+473,Functional neurosurgery,Yes
+474,Brain lobectomy,Yes
+475,Small bowel bypass,Yes
+479,Jejunostomy formation,Yes
+480,Jejunostomy closure,Yes
+481,Small bowel anastomosis,Yes
+482,Appendix removal - emergency,Yes
+483,Appendix removal - emergency keyhole,Yes
+484,Appendix removal elective,Yes
+485,Appendix removal elective - keyhole,Yes
+486,Panproctocolectomy ,Yes
+487,Panproctocolectomy - keyhole,Yes
+488,Total colectomy,Yes
+489,Total colectomy - keyhole,Yes
+490,Transverse colectomy,Yes
+491,Transverse colectomy - keyhole,Yes
+492,Sigmoid colectomy,Yes
+493,Sigmoid colectomy - keyhole,Yes
+494,Colectomy,Yes
+495,Colectomy - keyhole,Yes
+496,Colon lesion removal,Yes
+497,Colon lesion removal - keyhole,Yes
+498,Colon bypass,Yes
+499,Colon bypass - keyhole,Yes
+500,Open reduction intestinal obstruction,Yes
+501,Subtotal colectomy,Yes
+502,Subtotal colectomy - keyhole,Yes
+503,Rectal prolapse repair,Yes
+504,Intubation of rectum,Yes
+505,Anal sphincter dilatation,Yes
+506,Anal sphincter procedure,Yes
+507,Perineal abscess drainage,Yes
+508,Proctoscopy,Yes
+509,Ileoanal pouch procedure,Yes
+510,Flexible colonoscopy - diagnostic,Yes
+511,Flexible sigmoidoscopy - diagnostic,Yes
+512,Rigid sigmoidoscopy - diagnostic,Yes
+514,Anterior abdominal wall repair,Yes
+515,Umbilical procedure,Yes
+516,Emergency reopening of abdomen,Yes
+517,Anterior abdominal wall lesion removal,Yes
+518,Groin exploration,Yes
+519,Anterior abdominal wall reconstruction,Yes
+520,Peritoneum lesion removal,Yes
+521,Abdominal abscess - open drainage,Yes
+522,Omentum removal,Yes
+523,Small bowel repair,Yes
+524,Colon mesentery procedure,Yes
+525,Peritoneum procedure,Yes
+527,Abdominal abscess - image guided drainage,Yes
+529,Oesophagogastrectomy,Yes
+530,Oesophageal myotomy,Yes
+534,Liver resection,Yes
+535,Bile duct exploration,Yes
+536,Choledochoscopy,Yes
+537,Endoscopic biliary sphincterotomy ,Yes
+538,Pancreaticoduodenectomy/Whipple's procedure,Yes
+539,Pancreatectomy,Yes
+540,Partial pancreatectomy,Yes
+541,Bile duct resection,Yes
+542,Hepaticojejunostomy,Yes
+543,Small bowel bypass - keyhole,Yes
+544,Therapeutics - haemodialysis,No
+545,Therapeutics - ventilatory support,No
+546,Vaginal birth,Yes
+547,Induction of labour (obstetrics),Yes
+548,Cervical suture in pregnancy,Yes
+549,Instrumental birth,Yes
+550,Perineal repair following birth,Yes
+552,"Therapeutics - joint immobilisation (cast, sling, splint)",No
+553,Diagnostics - bone marrow biopsy,No
+554,Diagnostics - cervical smear test,No
+558,Brain tumour removal,Yes
+559,Brain biopsy,Yes
+561,Gliadel (carmustine wafers),Yes
+562,Gamma Knife stereotactic radiosurgery,Yes
+563,Meningeal lesion removal,Yes
+565,Brain abscess drainage,Yes
+566,Intracranial pressure (ICP) monitoring,Yes
+568,Congenital (encephalocele) brain surgery,Yes
+570,Repair of dura of brain,Yes
+572,Cranioplasty,Yes
+573,Craniofacial reconstruction,Yes
+574,Craniotomy & Craniectomy,Yes
+575,Skull lesion removal,Yes
+576,Skull lesion biopsy,Yes
+577,Cerebral spinal fluid (CSF) shunt,Yes
+578,Cerebral spinal fluid (CSF) procedure,Yes
+579,Cranial nerve surgery,Yes
+581,Pituitary gland surgery,Yes
+582,Sympathetic nerve surgery,Yes
+583,Brain haematoma removal,Yes
+588,Aneurysm surgery - clipping,Yes
+590,Blood clot removal - cerebral artery,Yes
+594,Arteriovenous malformation (AVM) surgery,Yes
+596,Aneurysm surgery - coiling,Yes
+597,Spinal cord lesion removal,Yes
+598,Spinal cord neurostimulator,Yes
+599,Spina bifida repair,Yes
+600,Repair of dura of spinal cord,Yes
+601,Spinal fluid drainage,Yes
+602,Intrathecal injection,Yes
+603,Intrathecal drug delivery system,Yes
+604,Lumbar Puncture (LP),No
+605,Spinal nerve root block - cervical,Yes
+606,Diagnostics - neurophysiology studies,No
+607,Oesophageal lesion removal,Yes
+608,Oesophageal bypass,Yes
+609,Oesophageal repair,Yes
+610,Oesophageal procedure,Yes
+611,Upper GI manometry,No
+612,Antireflux surgery,Yes
+613,Total gastrectomy,Yes
+614,Stomach lesion removal,Yes
+615,Gastrostomy insertion,Yes
+616,Gastrostomy closure,Yes
+617,Gastric procedure,Yes
+618,Weight loss surgery - gastric band removal,Yes
+619,Stomach pylorus procedure,Yes
+620,Duodenal procedure,Yes
+621,Liver transplantation,Yes
+622,Liver lesion removal,Yes
+623,Liver repair,Yes
+624,Liver procedure,Yes
+625,Liver procedures - endoscopic,Yes
+626,Liver blood vessel procedure - image guided,Yes
+627,Transjugular liver procedure,Yes
+628,Liver lesion procedure - image guided,Yes
+629,Liver lesion biopsy via skin,Yes
+630,Liver biopsy,Yes
+631,Gallbladder procedure,Yes
+632,Gallbladder procedure via skin,Yes
+633,Bile duct procedure ,Yes
+634,Biliary sphincterotomy - open,Yes
+635,Bile duct imaging with contrast,No
+636,ERCP - diagnostic,Yes
+637,Bile duct procedure via skin,Yes
+639,Endoscopic ultrasound bile duct examination,Yes
+640,Pancreatic lesion removal,Yes
+641,Pancreaticojejunostomy,Yes
+642,Pancreatic duct procedure,Yes
+643,Pancreatic procedure,Yes
+644,Pancreatic procedure via skin,Yes
+645,Splenectomy,Yes
+646,Splenic procedure,Yes
+647,Endoscopic pancreas ultrasound,Yes
+648,Haemorrhoid artery ligation operation (HALO),Yes
+649,Upper GI endoscopy - therapeutic,Yes
+650,Therapeutics - peritoneal dialysis,No
+651,External ear surgery,Yes
+652,Ear reconstruction,Yes
+653,Ossicular chain reconstruction,Yes
+654,Mastoid surgery,Yes
+656,Vertigo control procedure,Yes
+657,Implantable hearing devices,Yes
+658,Eustachian tube procedure,Yes
+659,Middle ear surgery,Yes
+660,Ear examination under anaesthesia,Yes
+661,Ear biopsy,Yes
+662,Lower limb bypass,Yes
+663,Lower limb angioplasty,Yes
+664,Lower limb amputation,Yes
+665,Emergency abdominal aortic aneurysm repair,Yes
+666,Endovascular aneurysm repair (EVAR),Yes
+668,Peripheral arterial procedures - open,Yes
+669,Peripheral arterial procedure via skin,Yes
+671,Other Cosmetic Nose Procedure,Yes
+672,Central Venous Catheterisation (CVC),Yes
+673,AV fistula (vascular access),Yes
+674,Vascular access,No
+675,Vascular port insertion,Yes
+676,Microvascular surgery,Yes
+677,Portocaval shunt,Yes
+678,Aorta and branches procedure - Open,Yes
+679,Aorta and branches procedure - Complex open,Yes
+680,Aortography,Yes
+681,Varicose vein phlebectomies,Yes
+683,Deep Venous Interventions (Image Guided),Yes
+684,IVC Filter Insertion,Yes
+685,IVC Filter Removal,Yes
+686,Venous surgery - supportive procedures,Yes
+687,Varicose vein glue injection,Yes
+688,Ankle Fusion,Yes
+690,Aortic valve valvuloplasty,Yes
+691,PCI (Percutaneous Coronary Intervention) - No Stent,Yes
+693,Diagnostics - electrophysiology (EP) studies,Yes
+694,Pelvic osteotomy,Yes
+695,Parathyroidectomy,Yes
+696,Patella resurfacing,Yes
+697,Nasogastric Tube Insertion,No
+700,Congenital deformity of hip repair,Yes
+701,Bladder obstruction surgery,Yes
+702,High Resolution Anoscopy (HRA) - diagnostic,Yes
+705,Wrist replacement (primary),Yes
+706,Wrist replacement (revision),Yes
+707,Cubital tunnel release (revision),Yes
+708,Vaginal prolapse repair (revision),Yes
+710,Allergy Testing,No
+711,Diagnostics - Autonomic testing,No
+712,Diagnostics - breath tests,No
+713,Diagnostics - ECG,No
+714,Diagnostics - endocrine ,No
+715,Diagnostics - genitourinary ,No
+716,Diagnostics - ophthalmology,No
+717,Diagnostics - respiratory,No
+718,Sleep study,No
+719,Diagnostics - unknown,No
+720,Rehabilitation,Yes
+721,Eye examination under anaesthesia,No
+722,Therapeutics - resuscitation,Yes
+723,Diagnostic laparoscopy - keyhole surgery,Yes
+724,Intra-abdominal chemotherapy (HIPEC),Yes
+725,Temporary cardiac pacing wires,Yes
+726,Bowel surgery - supportive procedures,No
+727,Diagnostics - lymphangiography ,No
+728,Epidural blood patch,Yes
+729,Peripheral nerve block,No
+730,Ultrasound guided peripheral nerve block,No
+731,Axillary node biopsy,Yes
+732,Axillary node clearance,Yes
+733,Breast biopsy,Yes
+734,Breast haematoma,Yes
+735,Capsulectomy of breast - total and partial,Yes
+736,Drainage of breast abscess or cyst,Yes
+737,Axillary (arm pit) reduction,Yes
+738,Re-excision of lesion of breast - lumpectomy,Yes
+739,Breast surgery - unknown,No
+740,Thyroglossal surgery,Yes
+741,Thyroid nodule removal,Yes
+742,Thyroid biopsy,Yes
+743,Parathyroid exploration,Yes
+744,Thymus gland removal (thymectomy),Yes
+745,Adrenal gland removal - adrenalectomy,Yes
+746,Adrenal gland biopsy,Yes
+747,Stem cell transplant,Yes
+748,Bone marrow donation,Yes
+749,Canthus lesion removal,Yes
+750,Canthus repair,Yes
+751,Conjunctiva lesion removal,Yes
+752,Conjunctiva repair,Yes
+753,Cornea repair,Yes
+754,Emergency eye socket (orbital) compartment decompression,Yes
+755,Removal of an eye,Yes
+756,Eye injections,Yes
+757,Eyebrow lesion removal,Yes
+758,Eyelid biopsy,Yes
+759,Eyelid closure,Yes
+760,Eyelid repair,Yes
+761,Eyelid lesion removal,Yes
+762,Insertion of artificial eyeball,Yes
+764,"Laser eye (refractive) surgery incl. LASIK, LASEK and PRK",Yes
+765,Laser treatment for glaucoma,Yes
+766,Laser photocoagulation and cryotherapy of retina,Yes
+767,Minimally invasive glaucoma surgery (MIGS),Yes
+768,Posterior capsulotomy (YAG laser),Yes
+769,Retinal membrane peel and removal,Yes
+770,Retinal repair - retinopexy,Yes
+771,Sclera buckling,Yes
+772,Surgical glaucoma treatment,Yes
+773,Surgical vision correction,Yes
+774,Therapeutic Contact Lenses (TLCs),Yes
+775,Blocked tear ducts - Dacryocystorhinostomy (DCR),Yes
+776,Blocked tear ducts - diagnostic tests,Yes
+777,Blocked tear ducts - punctoplasty,Yes
+778,Vitrectomy,Yes
+779,Aortic root replacement,Yes
+780,Atrial repair or removal,Yes
+781,Congenital heart defect repair,Yes
+782,Chest wall reconstruction,Yes
+783,Decortication of lung,Yes
+784,Diaphragm surgery,Yes
+785,Implantable loop recorder (ILR),Yes
+786,Endobronchial ultrasound (EBUS),Yes
+787,Partial or total lung removal,Yes
+788,Talc pleurodesis of lung,Yes
+789,Ventricle repair,Yes
+790,Lung biopsy,Yes
+791,Pericardial repair,Yes
+792,Septorhinoplasty,Yes
+793,Clitoris surgery,Yes
+794,Ear pinning (pinnaplasty),Yes
+795,Excess skin removal (brachioplasty),Yes
+796,Vaginal reconstruction - vaginoplasty,Yes
+797,Gender affirmation surgery,Yes
+798,Hair removal,Yes
+799,Hair transplant,Yes
+800,Neck lift,Yes
+801,Nose reconstruction,Yes
+802,Repair of ear lobe,Yes
+803,Buttock lift,Yes
+804,Thigh lift,Yes
+805,Hairline lowering (foreheadplasty),Yes
+806,Lip lift,Yes
+807,Lipofilling,Yes
+808,Mohs Micrographic Surgery (MMS),Yes
+809,Photodynamic therapy (PDT) to skin,Yes
+810,Phototherapy to skin,Yes
+811,Removal of foreign body from skin,Yes
+812,Skin biopsy,Yes
+813,Skin suturing,Yes
+814,Removal of skin sutures,Yes
+815,Sweat gland removal,Yes
+816,Botox for excessive sweating,Yes
+817,Botox to reduce wrinkles,Yes
+818,Skin flap,Yes
+819,Surgical wound debridement,Yes
+820,Skin graft,Yes
+821,Colposcopy,Yes
+822,Pulmonary endarterectomy (PEA),Yes
+823,Maggot (larvae) wound debridement,Yes
+824,Wound care,No
+825,Skin flap (revision),Yes
+826,Bronchoscopy - therapeutic,Yes
+828,Chest drain,Yes
+829,Microlaryngoscopy - diagnostic,Yes
+830,Non-septoplasty nasal septum surgery,Yes
+831,Nasal surgery for nosebleeds,Yes
+832,Tracheostomy,Yes
+833,Tonsil biopsy,Yes
+834,Tonsil lesion removal,Yes
+835,Adenoid biopsy,Yes
+836,Pharyngeal pouch procedure,Yes
+837,Vocal cord surgery,Yes
+838,Cleft lip and palate repair,Yes
+839,Dental abscess,Yes
+840,Scale and polish,No
+841,Dental crown,Yes
+842,Uvula removal,Yes
+843,Dental cyst removal,Yes
+844,Branchial cyst removal,Yes
+845,Dental fillings,Yes
+846,Dentures,Yes
+847,Chin reshaping (genioplasty),Yes
+848,Periodontal (gum) surgery,Yes
+849,Lip repair and/or reconstruction,Yes
+850,Mouth biopsy,Yes
+851,Mouth lesion removal,Yes
+852,Orthodontics,Yes
+853,Mouth repair and/or reconstruction,Yes
+854,Root canal,Yes
+855,Salivary duct surgery,Yes
+856,Surgical preparation for dentures and implants,Yes
+857,Tongue biopsy,Yes
+858,Tongue lesion removal,Yes
+859,Tongue removal,Yes
+860,Tongue-tie,Yes
+861,Pharyngectomy,Yes
+862,Facial reconstructive surgery,Yes
+863,Jaw reconstructive surgery,Yes
+864,Temporomandibular joint (TMJ) replacement,Yes
+865,Temporomandibular joint (TMJ) arthrotomy / arthroplasty,Yes
+866,Temporomandibular joint (TMJ) discectomy,Yes
+867,Reduction of temporomandibular joint (TMJ),Yes
+868,Temporomandibular joint (TMJ) arthroscopy,Yes
+869,Electrotome resection of prostate,Yes
+870,Holmium laser enucleation of prostate (HoLEP),Yes
+871,VaporTrode resection of prostate,Yes
+872,Rezum steam therapy of prostate,Yes
+873,Water jet ablation of prostate,Yes
+874,Greenlight laser vaporisation (PVP) of prostate,Yes
+876,Soft tissue sarcoma removal,Yes
+877,Benign soft tissue tumour removal,Yes
+878,Peripheral nerve neurostimulator,Yes
+879,Peripheral nerve surgery,Yes
+880,Tarsal tunnel release,Yes
+881,Spinal nerve root block - thoracic,Yes
+882,Spinal nerve root block - lumbar,Yes
+883,Spinal nerve root block - sacral,Yes
+884,Spinal myelography,Yes
+885,Vena cava surgery,Yes
+886,Blood clot removal - arterial,Yes
+887,Blood clot removal - venous,Yes
+888,Venous insufficiency surgery,Yes
+889,Bladder augmentation - Ileocystoplasty,Yes
+890,Bladder repair,Yes
+891,Bladder stone removal,Yes
+892,High intensity focused ultrasound (HIFU) for prostate cancer,Yes
+893,Transurethral Needle Ablation of the Prostate (TUNA),Yes
+894,Kidney biopsy,Yes
+895,Kidney cyst removal,Yes
+896,Kidney lesion removal,Yes
+897,Kidney examination via ureteroscopy,Yes
+898,Kidney transplant,Yes
+899,Nephrostomy tube insertion and care,Yes
+900,Male perineal surgery,Yes
+901,Prostate brachytherapy,Yes
+902,Prostate examination,Yes
+903,Prostate lesion removal,Yes
+904,Prostatic urethral lift (Urolift),Yes
+905,Prosthetic testicle,Yes
+906,Pyeloplasty,Yes
+907,Seminal vesicle removal,Yes
+908,Sperm extraction,Yes
+909,Spermatic cord surgery,Yes
+910,Suprapubic catheterisation,Yes
+911,Testicular biopsy,Yes
+912,Testicular lesion removal,Yes
+913,Undescended testicular surgery,Yes
+914,Ureter repair,Yes
+915,Ureteric stent via skin,Yes
+916,Urostomy,Yes
+917,Varicocele surgery,Yes
+918,Bladder Neck Incision (BNI),Yes
+919,Ureteric stent via ureteroscopy,Yes
+920,Stretching (hydrodistension) of the bladder,Yes
+921,Prostate removal - robotic assisted prostatectomy,Yes
+922,Kidney removal - robotic assisted nephrectomy,Yes
+923,Bladder removal - robotic assisted cystectomy,Yes
+924,Pyeloplasty - robotic assisted,Yes
+925,Nasojejunal (NJ) tube insertion,Yes
+926,Lymph node biopsy,Yes
+928,Lymph node removal,Yes
+929,Partial gastrectomy (for primary cancer),Yes
+930,Cervical biopsy,Yes
+931,Dilation of cervix,Yes
+932,Pelvic examination under anaesthesia,Yes
+933,Bartholin cyst treatment,Yes
+934,External cephalic version,Yes
+935,Fallopian tube investigations,Yes
+936,Fallopian tube repair,Yes
+937,Perineoplasty / perineorrhaphy,Yes
+938,Female perineal surgery,Yes
+939,Female sterilisation,Yes
+940,Female sterilisation reversal,Yes
+941,Ovarian drilling,Yes
+942,Hymenectomy,Yes
+943,Pouch of Douglas surgery,Yes
+944,Ovary examination - keyhole,Yes
+945,Ovary repair,Yes
+946,Pelvic adhesions surgery,Yes
+947,Removal of retained placenta,Yes
+948,Uterus prolapse repair,Yes
+949,Vagina lesion treatment,Yes
+950,Vagina biopsy,Yes
+951,Vaginal fistula repair,Yes
+952,Vaginal septum removal,Yes
+953,Vulva biopsy,Yes
+954,Vulva lesion treatment,Yes
+955,Pelvic clearance,Yes
+956,Hysterectomy - abdominal robotic assisted,Yes
+957,Hysterectomy - vaginal robotic assisted,Yes
+958,Fallopian tube and / or ovary removal - robotic assisted,Yes
+959,Ankle contracture release ,Yes
+960,Knee contracture release,Yes
+961,Wrist tendon repair ,Yes
+962,Knee fat pad removal,Yes
+963,Aspiration of hip joint,Yes
+964,Aspiration of knee joint,Yes
+965,Autologous blood injections for tendon repair,Yes
+966,Foot tendon release,Yes
+967,Foot tendon repair,Yes
+968,Knee tendon repair,Yes
+969,Hip replacement (primary) - robotic assisted,Yes
+970,Lower leg fascia release - fasciotomy,Yes
+971,Midfoot reconstruction,Yes
+972,Knee replacement (primary) - robotic assisted,Yes
+973,Plantar fibroma surgery,Yes
+974,Ankle fracture repair,Yes
+975,Femur shaft fracture repair,Yes
+976,Clavicle fracture repair,Yes
+977,Finger fracture repair,Yes
+978,Humerus fracture repair,Yes
+980,Radius fracture repair,Yes
+981,Tibia/fibula fracture repair,Yes
+982,Thumb fracture repair,Yes
+983,Wrist fracture repair,Yes
+984,Shoulder tendon release,Yes
+985,Shoulder tendon repair,Yes
+986,Tailbone removal,Yes
+987,Broken nose - nasal fracture reduction,Yes
+988,Microlaryngoscopy - therapeutic,Yes
+989,Intraoperative neuromonitoring in spinal surgery,Yes
+990,Earwax removal,Yes
+991,Pharynx examination under anaesthesia,Yes
+992,Plantar fibroma injection,Yes
+993,Carpal tunnel injection,Yes
+994,Achilles tendinopathy injection,Yes
+995,Shoulder injections,Yes
+996,Trigger finger injection,Yes
+997,Patella tendinopathy injection,Yes
+998,Tennis elbow injection,Yes
+999,Gluteal tendinopathy injection,Yes
+1000,"Biceps, triceps and pectoralis repair",Yes
+1001,Heel spur removal,Yes
+1002,Diagnostics - spinal imaging,Yes
+1003,Frozen shoulder distension,Yes
+1005,Hip and thigh muscle and tendon repair,Yes
+1006,Gastrocnemius release,Yes
+1007,Muscle biopsy,Yes
+1009,Diagnostics - bone biopsy,Yes
+1010,Soft tissue lesion removal,Yes
+1011,Bone lesion removal,Yes
+1012,Trapeziectomy,Yes
+1013,Carpectomy,Yes
+1014,Knee replacement (primary - unicompartmental) - robotic assisted,Yes
+1015,Knee replacement (primary - patellofemoral) - robotic assisted,Yes
+1016,IVC Stent Insertion,Yes
+1017,Male breast reduction surgery (gynaecomastia),Yes
+1018,Grommet maintenance and removal,Yes
+1019,Eardrum repair,Yes
+1020,Surgical treatment for endometriosis,Yes
+1021,Ankle tendon repair,Yes
+1022,Acromioclavicular joint replacement,Yes
+1023,Ligament reconstruction,Yes
+1024,Spinal nerve root block - unknown,Yes
+1025,Therapeutic bone curettage ,Yes
+1026,Forearm tendon repair,Yes
+1027,Evoked potential test,Yes
+1028,Thumb joint replacement,Yes
+1029,Cricopharyngeal botulinum toxin injection,Yes
+1030,Midfoot fusion,Yes
+1031,Rectal spacer insertion,Yes
+1033,Synovectomy - open,Yes
+1034,Hamstring tendon repair,Yes
+1035,Ankle cartilage repair,Yes
+1036,Bursa aspiration,Yes
+1037,Insertion or attention to internal fixation,Yes
+1038,Deflux Injection for Vesicoureteric Reflux (VUR),Yes
+Group ID,Name,Is operative?

@@ -1,0 +1,83 @@
+{
+  "test_timestamp": "2025-09-23 20:19:00",
+  "tested_procedure_id": 7,
+  "tested_procedure_name": "Breast implants",
+  "search_endpoints": {
+    "search_consultants": {
+      "status": 200,
+      "content_type": "text/html",
+      "is_json": false,
+      "response_size": 48083,
+      "is_html": true
+    },
+    "search_consultants_json": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_search_consultants": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_consultants_search": {
+      "error": "Exceeded 30 redirects."
+    },
+    "search_api": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  },
+  "procedure_search": {
+    "search_with_params": {
+      "status": 200,
+      "is_json": false,
+      "response_size": 47675,
+      "is_html": true,
+      "has_consultants": true
+    },
+    "search_json_with_params": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_search_with_params": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_consultants_with_params": {
+      "error": "Exceeded 30 redirects."
+    },
+    "search_api_with_params": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "search_with_name": {
+      "status": 200,
+      "is_json": false,
+      "response_size": 48085,
+      "is_html": true,
+      "has_consultants": true
+    },
+    "search_json_with_name": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  },
+  "efficiency_analysis": {
+    "current_approach": {
+      "consultants": 13487,
+      "procedure_ids_tested": 500,
+      "total_requests": 6743500,
+      "estimated_time_hours": 1873.1944444444443,
+      "success_rate": 0.02,
+      "successful_requests": 134870
+    },
+    "search_approach": {
+      "unique_procedures": 100,
+      "total_requests": 100,
+      "estimated_time_hours": 0.027777777777777776,
+      "consultants_per_procedure": 50,
+      "total_consultant_data": 5000
+    },
+    "improvement_factor": 67435.0,
+    "time_savings_hours": 1873.1666666666665
+  }
+}

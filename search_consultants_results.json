@@ -1,0 +1,479 @@
+{
+  "procedure_results": {
+    "procedure_7": {
+      "procedure_id": 7,
+      "consultants_found": 11,
+      "consultants": [
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            296254
+          ],
+          "primary_consultant_id": 296254,
+          "admissions": 480,
+          "satisfaction_percentage": 97,
+          "distance_miles": 0,
+          "consultation_fee": "50"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            304154
+          ],
+          "primary_consultant_id": 304154,
+          "admissions": 460,
+          "satisfaction_percentage": 95,
+          "distance_miles": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            148195
+          ],
+          "primary_consultant_id": 148195,
+          "admissions": 265,
+          "satisfaction_percentage": 95,
+          "distance_miles": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            233648
+          ],
+          "primary_consultant_id": 233648,
+          "admissions": 235,
+          "satisfaction_percentage": 97,
+          "distance_miles": 0,
+          "consultation_fee": "150"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            242334
+          ],
+          "primary_consultant_id": 242334,
+          "admissions": 175,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "0"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            238178
+          ],
+          "primary_consultant_id": 238178,
+          "admissions": 160,
+          "satisfaction_percentage": 96,
+          "distance_miles": 0,
+          "consultation_fee": "100"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            189531
+          ],
+          "primary_consultant_id": 189531,
+          "admissions": 115,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "200"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            170758
+          ],
+          "primary_consultant_id": 170758,
+          "admissions": 100,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "100"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            169461
+          ],
+          "primary_consultant_id": 169461,
+          "admissions": 90,
+          "satisfaction_percentage": 95,
+          "distance_miles": 0,
+          "consultation_fee": "100",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            370137
+          ],
+          "primary_consultant_id": 370137,
+          "admissions": 80,
+          "satisfaction_percentage": 95,
+          "distance_miles": 0,
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            260756
+          ],
+          "primary_consultant_id": 260756,
+          "admissions": 80,
+          "distance_miles": 0,
+          "consultation_fee": "200",
+          "remote_consultations": true
+        }
+      ]
+    },
+    "procedure_46": {
+      "procedure_id": 46,
+      "consultants_found": 11,
+      "consultants": [
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            123419
+          ],
+          "primary_consultant_id": 123419,
+          "admissions": 200,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "280",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            101787
+          ],
+          "primary_consultant_id": 101787,
+          "admissions": 200,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "265"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            138959
+          ],
+          "primary_consultant_id": 138959,
+          "admissions": 200,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "275"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            163806
+          ],
+          "primary_consultant_id": 163806,
+          "admissions": 195,
+          "satisfaction_percentage": 96,
+          "distance_miles": 0,
+          "consultation_fee": "300",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            102314
+          ],
+          "primary_consultant_id": 102314,
+          "admissions": 185,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "300"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            203476
+          ],
+          "primary_consultant_id": 203476,
+          "admissions": 165,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "350",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            71620
+          ],
+          "primary_consultant_id": 71620,
+          "admissions": 150,
+          "satisfaction_percentage": 96,
+          "distance_miles": 0,
+          "consultation_fee": "350"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            113906
+          ],
+          "primary_consultant_id": 113906,
+          "admissions": 140,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "200"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            120826
+          ],
+          "primary_consultant_id": 120826,
+          "admissions": 140,
+          "satisfaction_percentage": 97,
+          "distance_miles": 0
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            128081
+          ],
+          "primary_consultant_id": 128081,
+          "admissions": 135,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "275"
+        },
+        {
+          "procedure_id": 46,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            106430
+          ],
+          "primary_consultant_id": 106430,
+          "admissions": 135,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "260"
+        }
+      ]
+    },
+    "procedure_47": {
+      "procedure_id": 47,
+      "consultants_found": 11,
+      "consultants": [
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            85687
+          ],
+          "primary_consultant_id": 85687,
+          "admissions": 455,
+          "satisfaction_percentage": 97,
+          "distance_miles": 0,
+          "consultation_fee": "200",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            101787
+          ],
+          "primary_consultant_id": 101787,
+          "admissions": 350,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "265"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            199892
+          ],
+          "primary_consultant_id": 199892,
+          "admissions": 250,
+          "satisfaction_percentage": 94,
+          "distance_miles": 0,
+          "consultation_fee": "200"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            103492
+          ],
+          "primary_consultant_id": 103492,
+          "admissions": 245,
+          "satisfaction_percentage": 99,
+          "distance_miles": 0,
+          "consultation_fee": "250"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            141824
+          ],
+          "primary_consultant_id": 141824,
+          "admissions": 245,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "150"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            203283
+          ],
+          "primary_consultant_id": 203283,
+          "admissions": 230,
+          "satisfaction_percentage": 94,
+          "distance_miles": 0,
+          "consultation_fee": "350"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            128079
+          ],
+          "primary_consultant_id": 128079,
+          "admissions": 230,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "200"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            169737
+          ],
+          "primary_consultant_id": 169737,
+          "admissions": 230,
+          "satisfaction_percentage": 96,
+          "distance_miles": 0,
+          "consultation_fee": "250",
+          "remote_consultations": true
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            94953
+          ],
+          "primary_consultant_id": 94953,
+          "admissions": 225,
+          "satisfaction_percentage": 98,
+          "distance_miles": 0,
+          "consultation_fee": "240"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            116688
+          ],
+          "primary_consultant_id": 116688,
+          "admissions": 220,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "250"
+        },
+        {
+          "procedure_id": 47,
+          "extracted_from": "search_results",
+          "consultant_ids": [
+            184537
+          ],
+          "primary_consultant_id": 184537,
+          "admissions": 210,
+          "satisfaction_percentage": 100,
+          "distance_miles": 0,
+          "consultation_fee": "195"
+        }
+      ]
+    }
+  },
+  "total_consultants": 33,
+  "unique_consultant_ids": [
+    141824,
+    170758,
+    169737,
+    203283,
+    260756,
+    304154,
+    101787,
+    123419,
+    242334,
+    102314,
+    233648,
+    85687,
+    296254,
+    106430,
+    71620,
+    103492,
+    138959,
+    128079,
+    128081,
+    116688,
+    203476,
+    199892,
+    370137,
+    184537,
+    189531,
+    163806,
+    238178,
+    148195,
+    94953,
+    113906,
+    169461,
+    120826
+  ],
+  "efficiency_metrics": {},
+  "unique_consultant_count": 32,
+  "efficiency_comparison": {
+    "current_approach": {
+      "total_consultants": 13487,
+      "procedure_ids_tested": 500,
+      "total_requests": 6743500,
+      "estimated_time_hours": 1873.1944444444443,
+      "successful_requests": 134870
+    },
+    "search_approach": {
+      "procedures_tested": 3,
+      "total_requests": 15,
+      "estimated_time_hours": 0.004166666666666667,
+      "consultants_found": 33,
+      "unique_consultants": 32
+    },
+    "efficiency_improvement": {
+      "request_reduction_factor": 449566.6666666667,
+      "time_savings_hours": 1873.1902777777777,
+      "coverage_ratio": 0.0023726551494031287
+    }
+  }
+}

@@ -38,6 +38,14 @@ ENV/
 cache/
 cache_phin/
 
+# Large data files (exceed GitHub 100MB limit; keep locally or use Git LFS)
+consultants.csv
+consultants.jsonl
+images/
+
+# Production output (large generated files; regenerate with run_production_scraper.py)
+production_output/
+
 # Test outputs (optional - you may want to include some)
 test_output/
 test_output_clean/

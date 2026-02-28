@@ -1,0 +1,90 @@
+{
+  "test_timestamp": "2025-09-23 20:31:13",
+  "search_api_variations": {
+    "https://www.phin.org.uk/search/consultants.json": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search/consultants/7.json": {
+      "error": "Exceeded 30 redirects."
+    },
+    "https://www.phin.org.uk/search/consultants/procedure/7.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search-consultants.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search-consultants-by-procedure.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search/consultants.json?procedureId=7": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search/consultants.json?procedure_id=7": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/search/consultants.json?procedure=7": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/consultants/search.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/consultants/by-procedure.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/consultants/procedure/7.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/consultants.json?search=procedure&id=7": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/consultants.json?filter=procedure&value=7": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  },
+  "procedure_list_apis": {
+    "https://www.phin.org.uk/procedures.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/procedures/list.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/procedures/all.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/api/procedures.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/data/procedures.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/procedures/index.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/procedure-codes.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "https://www.phin.org.uk/procedure-ids.json": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  }
+}

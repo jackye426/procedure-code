@@ -1,0 +1,76 @@
+{
+  "total_consultants": 11,
+  "consultants": [
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 189193,
+      "name": "Mr Neil Cahoon",
+      "satisfaction_percentage": "suppressed"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 162035,
+      "name": "Mr Omar Quaba"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 100705,
+      "name": "Mr Mark Butterworth"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 115152,
+      "name": "Mr Cameron Raine"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 115077,
+      "name": "Mr Ken Stewart"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 124643,
+      "name": "Mr Hilal Bahia",
+      "satisfaction_percentage": "suppressed"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 250615,
+      "name": "Mr Christopher Cartlidge",
+      "satisfaction_percentage": "suppressed"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 187348,
+      "name": "Mr Dhananjay Kulkarni",
+      "satisfaction_percentage": "suppressed"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 214453,
+      "name": "Ms Ewa Majdak-Paredes"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 166391,
+      "name": "Mr Daniel Widdowson",
+      "satisfaction_percentage": "suppressed"
+    },
+    {
+      "procedure_id": 7,
+      "extracted_from": "improved_sapper_extraction",
+      "consultant_id": 156554,
+      "name": "Mr Richard Clark"
+    }
+  ]
+}

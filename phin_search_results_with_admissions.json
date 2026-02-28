@@ -1,0 +1,4125 @@
+{
+  "procedure_results": {
+    "procedure_7": {
+      "procedure_id": 7,
+      "procedure_name": "Breast implants",
+      "consultants_found": 485,
+      "consultants": [
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 189193,
+          "name": "Mr Neil Cahoon",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162035,
+          "name": "Mr Omar Quaba",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 100705,
+          "name": "Mr Mark Butterworth",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115152,
+          "name": "Mr Cameron Raine",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115077,
+          "name": "Mr Ken Stewart",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 124643,
+          "name": "Mr Hilal Bahia",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 250615,
+          "name": "Mr Christopher Cartlidge",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 187348,
+          "name": "Mr Dhananjay Kulkarni",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 214453,
+          "name": "Ms Ewa Majdak-Paredes",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 166391,
+          "name": "Mr Daniel Widdowson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 156554,
+          "name": "Mr Richard Clark",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 377352,
+          "name": "Mr Alessio Vinci",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 185796,
+          "name": "Mr Parkash Lohana",
+          "admissions": 70
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 243737,
+          "name": "Mr Russell Bramhall",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 144079,
+          "name": "Mr Ben Chew",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 264595,
+          "name": "Mr Neil Fairbairn",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 135872,
+          "name": "Professor Prof. Andrew Hart",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 108639,
+          "name": "Mr Anas Naasan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 112826,
+          "name": "Ms Margaret Strick",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 152700,
+          "name": "Mr Vivek Sivarajan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 91544,
+          "name": "Mr John Telfer",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 90527,
+          "name": "Mr Andrew Malyon",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 156641,
+          "name": "Mr David McGill",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168832,
+          "name": "Mr Jamil Ahmed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 250691,
+          "name": "Ms Lucy Khan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 163765,
+          "name": "Mr Alastair Lowrie",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 357537,
+          "name": "Mr Fabio Nicoli",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118084,
+          "name": "Mr Nicholas Collis",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 89022,
+          "name": "Mr Peter Hodgkinson",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 209260,
+          "name": "Mr Mogdad Alrawi",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 247182,
+          "name": "Mr Daniel Saleh",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 260756,
+          "name": "Mr Andrew Pieri",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 80
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 192169,
+          "name": "Mr Adam Critchley",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 250991,
+          "name": "Mr Robert Milligan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 101995,
+          "name": "Mr Nick Williams",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148479,
+          "name": "Mr Omar Ahmed",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 272628,
+          "name": "Mr Robert Thomas",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 143108,
+          "name": "Mr Joseph O'Donoghue",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 136851,
+          "name": "Mr Ahmed Ali-Khan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 203089,
+          "name": "Mr Richard Chalmers",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 79368,
+          "name": "Mr Matthias Erdmann",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162369,
+          "name": "Mr Omer Osmani",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162680,
+          "name": "Ms Paola Serra",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 272659,
+          "name": "Mr James Wokes",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 190010,
+          "name": "Mr Sunil Amonkar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 130257,
+          "name": "Mr Stuart McKirdy",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 138961,
+          "name": "Mr Chris Dunkin",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 152580,
+          "name": "Mr Jong Kim",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 230951,
+          "name": "Mr Alex Jones",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 153081,
+          "name": "Mr Pudhupalayam Bhaskar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 303501,
+          "name": "Mr Oliver Bassett",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 186472,
+          "name": "Mr Nadir Ali",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 174860,
+          "name": "Mr Milind Dalal",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 169461,
+          "name": "Mr Riccardo Frati",
+          "admissions": 90
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 110341,
+          "name": "Dr Shahab Mahdi",
+          "admissions": 35
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 268398,
+          "name": "Mr Giorgio Netri",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 377348,
+          "name": "Mr Brian Simons",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 112941,
+          "name": "Mr Hill, Chris",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 289778,
+          "name": "Mr Nicholas Hodgins",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 171155,
+          "name": "Mr Chidi Ekwobi",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 161501,
+          "name": "Mr Peter Mallon",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 130126,
+          "name": "Ms Samantha Sloan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 161069,
+          "name": "Mr Jeyaram Srinivasan",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 205985,
+          "name": "Mr Adeyinka Molajo",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 284683,
+          "name": "Mr Ammar Allouni",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149622,
+          "name": "Mr Ramachandran Prasad",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 179972,
+          "name": "Mr Mo Salhab",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 178162,
+          "name": "Professor Prof Ajay Mahajan",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 175554,
+          "name": "Mr Adel Fattah",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 119250,
+          "name": "Mr Richard Linforth",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168595,
+          "name": "Mr Andrew Williams",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 155430,
+          "name": "Mr Deemesh Oudit",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 253789,
+          "name": "Mr Ahmed Abd El Gawad",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 120702,
+          "name": "Mr Philip Turton",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 213048,
+          "name": "Mr Waseem Bhat",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147681,
+          "name": "Ms Grainne Bourke",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115493,
+          "name": "Mr Christopher Fenn",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 90679,
+          "name": "Mr Mark Liddington",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 164910,
+          "name": "Mr Kazi Rahman",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 151182,
+          "name": "Mr Ian Smith",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 169257,
+          "name": "Mr Ivan Depasquale",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 135637,
+          "name": "Ms Catherine Hernon",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159792,
+          "name": "Ms Shireen McKenzie",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 143760,
+          "name": "Mr Daniel Thornton",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 182376,
+          "name": "Mr Kailas Munot",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 182309,
+          "name": "Mr Mohammed Absar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 145945,
+          "name": "Mr Sohail Akhtar",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 174174,
+          "name": "Ms Rieka Taghizadeh",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 285724,
+          "name": "Mr Jamie Barnes",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 260895,
+          "name": "Mr Richard Frame",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 119276,
+          "name": "Mr Se Hwang Liew",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 196602,
+          "name": "Mr Jonathan Adamthwaite",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147079,
+          "name": "Mr Mysore Chandrashekar",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159022,
+          "name": "Mr Alexander Benson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 203977,
+          "name": "Mr Ranjeet Jeevan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148662,
+          "name": "Mr Ommen Koshy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 160572,
+          "name": "Mr Hassan Shaaban Ali",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 135337,
+          "name": "Ms Orla Austin",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 294389,
+          "name": "Mr Nikolaos Lymperopoulos",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 110092,
+          "name": "Mr George Spyrou",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 259048,
+          "name": "Mr Will JM Holmes",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 302584,
+          "name": "Ms Lopa Patel",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 123074,
+          "name": "Ms Anne Tansley",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 248380,
+          "name": "Mr Petros Yiannoullou",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 99599,
+          "name": "Mr Ali Jumaa",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 226956,
+          "name": "Mr Sharma, Hrsikesa \\",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 157258,
+          "name": "Mr Christian West",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 107433,
+          "name": "Professor Gerard Byrne",
+          "admissions": 30
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 63302,
+          "name": "Professor Mr Andrew Baildam",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 138655,
+          "name": "Mr Gerard Lambe",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 208846,
+          "name": "Mr Damir Kosutic",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 190690,
+          "name": "Ms Rachel Holt",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159004,
+          "name": "Mr James Harvey",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 145352,
+          "name": "Ms Emma De Sousa",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 196187,
+          "name": "Ms Siobhan O'Ceallaigh",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 138844,
+          "name": "Mr Gary Ross",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134113,
+          "name": "Mr Hamayun Ayub",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148947,
+          "name": "Mr Sumohan Chatterjee",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 247100,
+          "name": "Mr Rajiv Dave",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 175568,
+          "name": "Mr Jalal Kokan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 195902,
+          "name": "Ms Anjana Satpathy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147293,
+          "name": "Mr Muhammad Sharif",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 171564,
+          "name": "Mr Robert Winterton",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 93509,
+          "name": "Mr Stuart Wilson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 170758,
+          "name": "Mr Reza Nassab",
+          "admissions": 100
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149409,
+          "name": "Mr Richard Johnson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162184,
+          "name": "Mr Andrea Marando",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 100195,
+          "name": "Mrs Claudia Harding-Mackean",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 200652,
+          "name": "Miss Miss Sue Hignett",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118137,
+          "name": "Miss Iman Azmy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 109447,
+          "name": "Mr David Dujon",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 95781,
+          "name": "Mr David Ralston",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 165475,
+          "name": "Mr Vasudev Karri",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 198797,
+          "name": "Mr Olumuyiwa Olubowale",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 248964,
+          "name": "Mr Walid Abou Samra",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134610,
+          "name": "Mr Fahmy Fahmy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134694,
+          "name": "Mr Muhammad Riaz",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 106271,
+          "name": "Mr Alastair Platt",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 176474,
+          "name": "Mr Kartikae Grover",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141818,
+          "name": "Mr Peter Kneeshaw",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 194071,
+          "name": "Mr Ashutosh Kotwal",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 151671,
+          "name": "Mr Paolo Matteucci",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 165758,
+          "name": "Mr Shahidul Huq",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 172667,
+          "name": "Mr Amir Ismail",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 153768,
+          "name": "Mr Sankaran Narayanan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 106355,
+          "name": "Mr Stephen McCulley",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134465,
+          "name": "Ms Anna Raurell Rosique",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 123028,
+          "name": "Mr Matthew Smith",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 154251,
+          "name": "Mr Tuabin Rasheed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 293659,
+          "name": "Mr Tamimy, Sarmad",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141220,
+          "name": "Mr Kanakkarasan Mehboob Ali",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149885,
+          "name": "Mr Philip Brackley",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 181949,
+          "name": "Mr Amit Goyal",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 131888,
+          "name": "Ms Mary O'Brien",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 238073,
+          "name": "Mr Anzors Gvaramadze",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 385752,
+          "name": "Mr Emanuele Garreffa",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 124793,
+          "name": "Mr Graham Offer",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 235283,
+          "name": "Mr Jaroslaw Krupa",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 188594,
+          "name": "Ms Monika Kaushik",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 202892,
+          "name": "Ms Georgette Oni",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 167204,
+          "name": "Ms Kalliope Valassiadou",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 218356,
+          "name": "Mr Seni Mylvaganam",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 158141,
+          "name": "Mr Darren Lewis",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118611,
+          "name": "Ms Maria Matey Cristobal",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 121525,
+          "name": "Mr Naiem Moiemen",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162730,
+          "name": "Mr Tapan Sircar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 189825,
+          "name": "Mr Narendra Basu",
+          "admissions": 30
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 137511,
+          "name": "Mrs Effie Katerinaki",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 262579,
+          "name": "Ms Kerstin Oestreich",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 233722,
+          "name": "Mr Khurram Khan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 178206,
+          "name": "Dr Raghavan Vidya",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115471,
+          "name": "Mr Atul Khanna",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 164197,
+          "name": "Miss Ms Anne Dancey",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 132600,
+          "name": "Mr Mohammed Hassan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 121453,
+          "name": "Mrs Chien C Kat",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 94209,
+          "name": "Mr Muhamad Fatah",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 70469,
+          "name": "Mr Hiroshi Nishikawa",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 274324,
+          "name": "Mr Andrej Salibi",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 81281,
+          "name": "Ms Ruth Waters",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 202815,
+          "name": "Miss Salena Bains",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 190165,
+          "name": "Mr Simon Pilgrim",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 88667,
+          "name": "Mr Sanjay Varma",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 187168,
+          "name": "Mr Jagadeesan, Jag",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 132252,
+          "name": "Mr Jonathan Staiano",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 275408,
+          "name": "Mr Walid Sasi",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 136870,
+          "name": "Mr Darren Chester",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 87819,
+          "name": "Mr Dr Rana Das-Gupta",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 250439,
+          "name": "Mr Haitham Hassan Mohamed Osman Khalil",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 304154,
+          "name": "Mr Mohamed Maklad",
+          "admissions": 460
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148195,
+          "name": "Dr Jaysheela Mudera",
+          "admissions": 265
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 297015,
+          "name": "Mr Guirgis Awad",
+          "admissions": 60
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 221767,
+          "name": "Mr Sreekumar Sundara Rajan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 355745,
+          "name": "Ms Giulia Colavitti",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 276240,
+          "name": "Mr George Filobbos",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 170301,
+          "name": "Mr Stuart Robertson",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 144665,
+          "name": "Miss Joanna Skillman",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 102175,
+          "name": "Mr Alan Park",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 146973,
+          "name": "Mr Hamed Khan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 241140,
+          "name": "Mr David Izadi",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 123215,
+          "name": "Mr Steven Thrush",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 156286,
+          "name": "Mr Thomas Chapman",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 132406,
+          "name": "Mr Demetrius Evriviades",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 102688,
+          "name": "Mr Vikram Vijh",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 189763,
+          "name": "Mr Anthony Barabas",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 109650,
+          "name": "Professor Charles Malata",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 79861,
+          "name": "Mr Tariq Ahmad",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 161732,
+          "name": "Mr Steven Goh",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147418,
+          "name": "Mr Joseph Walls",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 244320,
+          "name": "Mr Habib Tafazal",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 196676,
+          "name": "Ms Amy Burger",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 101983,
+          "name": "Mr Michael Tyler",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148690,
+          "name": "Mr Nitin Vaingankar",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147548,
+          "name": "Mr Sinclair Gore",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168542,
+          "name": "Mr Sherif Wilson",
+          "admissions": 50
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 94761,
+          "name": "Mr Charlie Chan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 191012,
+          "name": "Mr Shaheel Chummun",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 255201,
+          "name": "Ms Philippa Clare Jackson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118919,
+          "name": "Mr Umraz Khan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 249662,
+          "name": "Ms Jurga Pikturnaite",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 144169,
+          "name": "Miss Ms Fiona Court",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 244931,
+          "name": "Mr Sandip Hindocha",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 154706,
+          "name": "Mr Muhammad Javaid",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 353143,
+          "name": "Mr Hazem Alfie",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 84930,
+          "name": "Mr Peter G Budny",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 321597,
+          "name": "Mr Ahmed Emam",
+          "admissions": 65
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 99659,
+          "name": "Mr Michael Irwin",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 112949,
+          "name": "Mr Dean Boyce",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127972,
+          "name": "Mr Richard Price",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 175673,
+          "name": "Professor Iain Whitaker",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 188512,
+          "name": "Mr Amit Agrawal",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 83678,
+          "name": "Mr Per Hall",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118807,
+          "name": "Mr Simon Lee",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 142138,
+          "name": "Mr Paul Wilson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 119714,
+          "name": "Mr Ian Grant",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 320205,
+          "name": "Ms Eleftheria Kleidi",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 135705,
+          "name": "Mr Titus Adams",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 119461,
+          "name": "Professor Professor Michael Douek",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 153319,
+          "name": "Mr Sumit Goyal MBE",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 150702,
+          "name": "Mr Peter Kalu",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149581,
+          "name": "Ms Nicola Petrie",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 217608,
+          "name": "Mr Dennis Remoundos",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134435,
+          "name": "Professor Henricus Giele",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 151462,
+          "name": "Mr Matthew Potter",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 301164,
+          "name": "Mr Guido KÃ¶hler",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 158582,
+          "name": "Mr Sam Norton",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 264990,
+          "name": "Ms Anais Rosich-medina",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 153169,
+          "name": "Mr Maged Hussien",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 226704,
+          "name": "Ms Dhalia Masud",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134371,
+          "name": "Professor Marc Moncrieff",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168601,
+          "name": "Mr Andrew Snelling",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 79881,
+          "name": "Ms Elaine Sassoon",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 217525,
+          "name": "Mr Hyder Ridha",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 50766,
+          "name": "Mr Miles Dickson",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 234879,
+          "name": "Mr Foiz Ahmed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 83249,
+          "name": "Mr Nicholas James",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 179891,
+          "name": "Miss Sasirekha Govindarajulu",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126317,
+          "name": "Miss Lisa Sacks",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 72891,
+          "name": "Mr Nigel Mercer",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 192174,
+          "name": "Ms Anushka Chaudhry",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 190926,
+          "name": "Mr Simon Hawkins",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 248482,
+          "name": "Ms Samantha Williams",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 151018,
+          "name": "Ms Harleen Deol",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 158107,
+          "name": "Mr Shadi Ghali",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 304297,
+          "name": "Mr Manaf Khatib",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149488,
+          "name": "Mr Navid Jallali",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159849,
+          "name": "Mr Jamie McIntosh",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 123464,
+          "name": "Mr Giles Cunnick",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 234392,
+          "name": "Mr Marcus Davis",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 140474,
+          "name": "Mr Prashant Govilkar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 279401,
+          "name": "Ms Rachel Clancy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 81163,
+          "name": "Mr Nigel Carver",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 172095,
+          "name": "Mr Fateh Ahmad",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 139375,
+          "name": "Ms Kallirroi Tzafetta",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 176888,
+          "name": "Mr Arunmoy Chakravorty",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 170832,
+          "name": "Mr Kelvin YM Chong",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 114347,
+          "name": "Miss Lee Lai",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 175768,
+          "name": "Mr Maisam Fazel",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 247709,
+          "name": "Ms Jajini Susan Varghese",
+          "admissions": 30
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 85811,
+          "name": "Mr David Crawford",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 112805,
+          "name": "Ms Sunita Shrotria",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 117011,
+          "name": "Mr Brendan Smith",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 116290,
+          "name": "Mr Anthony Armstrong",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 167589,
+          "name": "Mr Debashis Ghosh",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 133552,
+          "name": "Mr Mohamed Hanief",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 160627,
+          "name": "Mr Mahendra Kulkarni",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 167173,
+          "name": "Mr Ibby (Ibrahr) Younis",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 166679,
+          "name": "Mr Fulvio Urso-Baiarda",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 113071,
+          "name": "Mr Stephen Hamilton",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 164308,
+          "name": "Ms Jasdeep Gahir",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127132,
+          "name": "Ms Fawzia Imtiaz-Crosbie",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 238178,
+          "name": "Mr Adriano Seno",
+          "admissions": 160
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 370137,
+          "name": "Ms Nefer Fallico",
+          "admissions": 80
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 282007,
+          "name": "Ms Shan Shan Jing",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 75
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 253814,
+          "name": "Dr Marcos Paulo Sforza De Almeida",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141938,
+          "name": "Mr Musa Barkeji",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168638,
+          "name": "Mr Jason Lee",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 247414,
+          "name": "Mr Kuen Yeow Chin",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 101911,
+          "name": "Ms Dominika Predolac",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126668,
+          "name": "Mr Rajanpal Uppal",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 187352,
+          "name": "Mr Kaiyumars Contractor",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 252824,
+          "name": "Ms Anna De Leo",
+          "admissions": 50
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 103672,
+          "name": "Mr David Floyd",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 146167,
+          "name": "Ms Tasha Gandamihardja",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 109477,
+          "name": "Mr Mohamed Shibu",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147475,
+          "name": "Mr M Z Ullah",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 260482,
+          "name": "Mr Dariush Nikkhah",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 140489,
+          "name": "Mr Peng Tan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 264139,
+          "name": "Mr Christopher Davis",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127027,
+          "name": "Mr Simon Smith",
+          "admissions": 30
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 97922,
+          "name": "Dr Jacqueline Lewis",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 124232,
+          "name": "Mr Rajesh Ragoowansi",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 255713,
+          "name": "Ms Mahwash Masood Babar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 128457,
+          "name": "Mr Fortune Iwuagwu",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 217255,
+          "name": "Mr Adam Sierakowski",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 183170,
+          "name": "Mr Makarand Tare",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147158,
+          "name": "Mr William Van Niekerk",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 62964,
+          "name": "Mr Norman Waterhouse",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 241422,
+          "name": "Mr Kshemendra Senarath-Yapa",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 296254,
+          "name": "Mr Georgios Samouris",
+          "admissions": 480
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 233648,
+          "name": "Mr Benjamin Jamnadas-Khoda",
+          "admissions": 235
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 242334,
+          "name": "Dr Linda Fiumara",
+          "admissions": 175
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 120876,
+          "name": "Mr Taimur Shoaib",
+          "admissions": 75
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 128627,
+          "name": "Mr John Giannas",
+          "admissions": 65
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 149386,
+          "name": "Dr Umar Khan",
+          "admissions": 65
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 113038,
+          "name": "Mr Paul Harris",
+          "admissions": 60
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 181273,
+          "name": "Mr Abdul  Kasem",
+          "admissions": 55
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 114604,
+          "name": "Professor  Prof Kefah Mokbel",
+          "admissions": 55
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162882,
+          "name": "Mr Mark Solomos",
+          "admissions": 50
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 176457,
+          "name": "Mr Massimiliano Marcellino",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 188652,
+          "name": "Mr Dan Marsh",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 217683,
+          "name": "Mr Theodore Nanidis",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 371050,
+          "name": "Dr Veerle Rotsaert",
+          "admissions": 25
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 142092,
+          "name": "Mr Sheikh Ahmad",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 182912,
+          "name": "Mr Haresh Devalia",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115224,
+          "name": "Mr Mark Ho-Asjoe",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 230202,
+          "name": "Mr Kieran Power",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 165357,
+          "name": "Mr Mohammed Ali Akhavani",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 237350,
+          "name": "Mr Reza Alamouti",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 136366,
+          "name": "Mr Naveen Cavale",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 128241,
+          "name": "Mr Mohsen El Gammal",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 145687,
+          "name": "Mr Matthew Griffiths",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 95571,
+          "name": "Mr Gerald Gui Peng Hock",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 204881,
+          "name": "Mr Aadil A Khan",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 243901,
+          "name": "Mr Riaz Agha",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 202786,
+          "name": "Mr Mohsin Dani",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 113642,
+          "name": "Mr Philip Drew",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 158099,
+          "name": "Mr Jasper Gill",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 88476,
+          "name": "Mr Demetrios Hadjiminas",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126827,
+          "name": "Ms Katy Hogben",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 61330,
+          "name": "Dr Annamalaikani Jeyapragash",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 124553,
+          "name": "Ms Angelica Kavouni",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 106513,
+          "name": "Mr Patrick Mallucci",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 218710,
+          "name": "Mr Patani, Neill",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 177786,
+          "name": "Mr Antony Pittathankal",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 102481,
+          "name": "Mr Adrian Richards",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 248944,
+          "name": "Mr Dario Rochira",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 51762,
+          "name": "Mr Jan Stanek",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 199327,
+          "name": "Dr Omar Tillo",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127164,
+          "name": "Mr Paul Tulley",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 181732,
+          "name": "Ms Shweta Aggarwal",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 234428,
+          "name": "Mr Muneer Ahmed",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162421,
+          "name": "Mr Ioannis Alexandridis",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 84585,
+          "name": "Mr Ragheed Al-Mufti",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 275221,
+          "name": "Mr Olivier Amar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118136,
+          "name": "Mr Mr Miles Berry",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 113369,
+          "name": "Mr Jonathan Britto",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 308506,
+          "name": "Ms Chloe Constantinou",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 119363,
+          "name": "Mr Simon Eccles",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 169464,
+          "name": "Mr Davood Fallahdar",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 134592,
+          "name": "Mr Mark Gittos",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 264078,
+          "name": "Mr Hafed Hamza",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126412,
+          "name": "Mr Kevin Harris",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141480,
+          "name": "Mr Lucian Ion",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 88405,
+          "name": "Mr Basim Matti",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 105512,
+          "name": "Mr Roy Ng",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 78004,
+          "name": "Mr Nicholas Parkhouse",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 132278,
+          "name": "Miss Ms Caroline Payne",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 138907,
+          "name": "Mr Allen Rezai",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 137715,
+          "name": "Ms Victoria Rose",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 198192,
+          "name": "Mr Samer Saour",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162380,
+          "name": "Mr Hagen Schumacher",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 187221,
+          "name": "Mr Manish Sinha",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 120641,
+          "name": "Mr Adam Topping",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 192862,
+          "name": "Mr William Townley",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 205964,
+          "name": "Dr Ulka Vamadevan",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 191929,
+          "name": "Mr Liaquat Verjee",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168553,
+          "name": "Mr Chris Abela",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 62962,
+          "name": "Mr Tim Davidson",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 292758,
+          "name": "Mr Giovanni Ferrando",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 182451,
+          "name": "Mr Ali Ghanem",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 243949,
+          "name": "Mr Onur Gilleard",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 106141,
+          "name": "Mr Rajiv Grover",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 137509,
+          "name": "Ms Laila Parvanta",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 97002,
+          "name": "Mr Waseem Saeed",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 217639,
+          "name": "Ms Sunita Saha",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115591,
+          "name": "Dr Mr Anastasios Tsekouras",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 237298,
+          "name": "Mr Hussein Tuffaha",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 150909,
+          "name": "Mr Giles Davies",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 148883,
+          "name": "Mr Dibyesh Banerjee MBBS MS FRCSEd FRCS",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 235247,
+          "name": "Ms Laura Johnson",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 129527,
+          "name": "Mr Rajiv Vashisht",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 93693,
+          "name": "Mr Simon Wood",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 406804,
+          "name": "Mr Giuseppe Di Taranto",
+          "admissions": 60
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 166782,
+          "name": "Mr Adam Sawyer",
+          "admissions": 50
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 130288,
+          "name": "Mr Stuart James",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 255337,
+          "name": "Mr Hazim Sadideen",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 35
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 161759,
+          "name": "Mr Kelvin Ramsey",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 199025,
+          "name": "Miss Sujatha Tadiparthi",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 273727,
+          "name": "Mr Edmund Fitzgerald O'connor",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 85989,
+          "name": "Mr David Gateley",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 88541,
+          "name": "Mr Hisham Hamed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162528,
+          "name": "Ms Seema Seetharam",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 128282,
+          "name": "Mr Faisal Mihaimeed",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 251718,
+          "name": "Ms Maleeha Hameed Mughal",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 317889,
+          "name": "Mr Marios-Konstantinos Tasoulis",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 111810,
+          "name": "Mr Andrew Watts",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 88290,
+          "name": "Professor Zoe Winters",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118658,
+          "name": "Ms Eyfrossini Katsarma",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115235,
+          "name": "Ms Nicola Roche",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 142263,
+          "name": "Mrs Isabella Karat",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 447108,
+          "name": "Dr Lara De Luca Maciel",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 109996,
+          "name": "Mr Raouf Daoud",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 281721,
+          "name": "Mr Asmat Din",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 121422,
+          "name": "Mr Venkataswamy Rama Krishnan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 147760,
+          "name": "Mr Ali Salih",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 116782,
+          "name": "Mr Martin Vesely",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127829,
+          "name": "Mr Neil Bulstrode",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 109473,
+          "name": "Mr Drew Fleming",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 120945,
+          "name": "Ms Catherine Milroy",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 91194,
+          "name": "Mr Anup Sharma",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 166539,
+          "name": "Mr Adam Blackburn",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 133236,
+          "name": "Mr Omotayo Johnson",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 182287,
+          "name": "Mr Manish Kothari",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 204632,
+          "name": "Ms Sarah Tang",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159853,
+          "name": "Ms Karina Cox",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 118306,
+          "name": "Mr James  Colville",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 191933,
+          "name": "Mr Jonathan Lohn",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 114426,
+          "name": "Ms Caroline McGuiness",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126998,
+          "name": "Ms Diana Slade-Sharman",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115594,
+          "name": "Mr Eunan Tiernan",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 189531,
+          "name": "Mr Will Al Sarakbi",
+          "admissions": 115
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 169854,
+          "name": "Mr Peter Barry",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 161151,
+          "name": "Ms Katherine Krupa",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 165738,
+          "name": "Mr Farrokh Pakzad",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 162106,
+          "name": "Ms Marion Grob",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 99020,
+          "name": "Mr Jeremy Hurren",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 99541,
+          "name": "Ms Siobhan Laws",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 220600,
+          "name": "Mr Harun Thomas",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 275304,
+          "name": "Ms Claire Jane Zweifel",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159987,
+          "name": "Mr Oliver Harley",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 240145,
+          "name": "Mr Siva Kumar",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 127497,
+          "name": "Mr Avi Agrawal",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 113635,
+          "name": "Mr Baljit Dheansa",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141464,
+          "name": "Mr Asit Khandwala",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 138469,
+          "name": "Miss Shamaela Waheed",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 170351,
+          "name": "Mr Chris Wallace",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 128135,
+          "name": "Miss Ms Delilah Hassanally",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 150056,
+          "name": "Mr Marc Pacifico",
+          "admissions": 45
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 241390,
+          "name": "Ms Nora Nugent",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 123699,
+          "name": "Mr Paul Banwell",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 141492,
+          "name": "Ms Anita Hazari",
+          "admissions": 20
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 126345,
+          "name": "Mr Martin Jones",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 117655,
+          "name": "Mr John Pereira",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159093,
+          "name": "Mr Simon Mackey",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 131531,
+          "name": "Mr Charles Nduka",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 83638,
+          "name": "Mr Mark Pickford",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 356608,
+          "name": "Mr Omar Moyasser Dawood Dawood",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "-"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 117625,
+          "name": "Mr Dexter Perry",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 99371,
+          "name": "Ms Abigail Evans",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 237955,
+          "name": "Miss Deepika Akolekar",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 168583,
+          "name": "Mr Charles Durrant",
+          "admissions": 35
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 202703,
+          "name": "Ms Sophie Helme",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 289811,
+          "name": "Mr Ian King",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 260525,
+          "name": "Ms Victoria Teoh",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 284080,
+          "name": "Mr Michal Uhercik",
+          "satisfaction_percentage": "suppressed",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159701,
+          "name": "Ms Chalmers, Claire Ritchie",
+          "satisfaction_percentage": "suppressed",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 124109,
+          "name": "Mr Michael Green",
+          "admissions": 10
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 140560,
+          "name": "Mr Christian Mills",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 111861,
+          "name": "Mr John Davison",
+          "admissions": 40
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 92100,
+          "name": "Mr David Ross",
+          "admissions": 15
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 291012,
+          "name": "Mr Alexander Armstrong",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 105117,
+          "name": "Mr Antony Fitton",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 159732,
+          "name": "Mr Andrew Mellington",
+          "admissions": "7 or fewer"
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 115830,
+          "name": "Mr Chiledu Chianakwalam",
+          "admissions": 0
+        },
+        {
+          "procedure_id": 7,
+          "extracted_from": "sapper_javascript_data",
+          "consultant_id": 173894,
+          "name": "Ms Ms Rebecca Dunlop",
+          "admissions": 10
+        }
+      ]
+    }
+  },
+  "total_consultants": 485,
+  "unique_consultant_ids": [
+    94209,
+    79881,
+    284683,
+    182287,
+    106513,
+    147475,
+    126998,
+    118807,
+    243737,
+    178206,
+    202786,
+    182309,
+    120876,
+    116782,
+    159792,
+    127027,
+    297015,
+    213048,
+    321597,
+    202815,
+    172095,
+    196676,
+    149581,
+    204881,
+    102481,
+    147548,
+    174174,
+    108639,
+    188512,
+    186472,
+    182376,
+    159849,
+    301164,
+    159853,
+    268398,
+    139375,
+    120945,
+    133236,
+    149622,
+    151671,
+    118919,
+    202892,
+    198797,
+    123028,
+    141464,
+    127132,
+    112805,
+    217255,
+    153768,
+    135337,
+    141480,
+    233648,
+    188594,
+    182451,
+    78004,
+    141492,
+    112826,
+    127164,
+    243901,
+    123074,
+    291012,
+    147681,
+    190690,
+    88290,
+    188652,
+    243949,
+    162035,
+    272628,
+    159987,
+    233722,
+    356608,
+    272659,
+    117011,
+    145687,
+    102688,
+    137509,
+    137511,
+    112941,
+    147760,
+    112949,
+    162106,
+    170301,
+    176457,
+    123215,
+    203089,
+    88405,
+    176474,
+    192862,
+    100705,
+    164197,
+    371050,
+    209260,
+    170351,
+    199025,
+    149885,
+    260482,
+    237955,
+    115077,
+    162184,
+    303501,
+    113038,
+    143760,
+    264595,
+    158099,
+    158107,
+    88476,
+    90527,
+    260525,
+    113071,
+    133552,
+    262579,
+    217525,
+    158141,
+    317889,
+    131531,
+    190926,
+    115152,
+    119250,
+    164308,
+    135637,
+    88541,
+    119276,
+    137715,
+    166391,
+    129527,
+    238073,
+    141818,
+    377348,
+    377352,
+    217608,
+    127497,
+    240145,
+    115224,
+    145945,
+    135705,
+    115235,
+    191012,
+    217639,
+    150056,
+    94761,
+    51762,
+    90679,
+    248380,
+    162369,
+    119363,
+    250439,
+    221767,
+    123464,
+    162380,
+    121422,
+    217683,
+    88667,
+    168542,
+    244320,
+    238178,
+    84585,
+    168553,
+    121453,
+    141938,
+    162421,
+    172667,
+    156286,
+    182912,
+    447108,
+    168583,
+    154251,
+    166539,
+    168595,
+    260756,
+    168601,
+    105117,
+    242334,
+    199327,
+    248482,
+    119461,
+    121525,
+    168638,
+    135872,
+    99020,
+    320205,
+    144079,
+    385752,
+    113369,
+    162528,
+    148195,
+    97002,
+    250615,
+    176888,
+    146167,
+    170758,
+    189193,
+    174860,
+    142092,
+    115471,
+    275221,
+    166679,
+    293659,
+    264990,
+    260895,
+    187168,
+    115493,
+    144169,
+    131888,
+    123699,
+    142138,
+    230202,
+    160572,
+    250691,
+    70469,
+    170832,
+    187221,
+    127829,
+    275304,
+    279401,
+    160627,
+    158582,
+    353143,
+    162680,
+    117625,
+    166782,
+    168832,
+    183170,
+    109447,
+    115591,
+    156554,
+    115594,
+    117655,
+    234392,
+    252824,
+    109473,
+    119714,
+    109477,
+    107433,
+    162730,
+    142263,
+    234428,
+    89022,
+    84930,
+    275408,
+    187348,
+    187352,
+    156641,
+    134113,
+    113635,
+    127972,
+    259048,
+    113642,
+    289778,
+    148479,
+    152580,
+    289811,
+    181273,
+    304154,
+    285724,
+    105512,
+    99371,
+    164910,
+    91194,
+    162882,
+    130126,
+    109650,
+    154706,
+    189531,
+    250991,
+    248944,
+    115830,
+    281721,
+    152700,
+    248964,
+    128135,
+    205964,
+    171155,
+    132252,
+    357537,
+    205985,
+    304297,
+    150702,
+    136366,
+    148662,
+    132278,
+    140474,
+    72891,
+    111810,
+    244931,
+    203977,
+    140489,
+    124109,
+    130257,
+    148690,
+    99541,
+    255201,
+    134371,
+    138469,
+    130288,
+    128241,
+    218356,
+    111861,
+    103672,
+    167173,
+    81163,
+    99599,
+    140560,
+    406804,
+    144665,
+    308506,
+    128282,
+    159004,
+    134435,
+    167204,
+    169257,
+    161069,
+    159022,
+    83249,
+    132406,
+    247100,
+    195902,
+    296254,
+    273727,
+    134465,
+    189763,
+    118084,
+    93509,
+    124232,
+    99659,
+    95571,
+    255337,
+    126317,
+    159093,
+    118136,
+    118137,
+    150909,
+    234879,
+    161151,
+    189825,
+    81281,
+    126345,
+    247182,
+    226704,
+    148883,
+    282007,
+    91544,
+    138655,
+    355745,
+    109996,
+    284080,
+    214453,
+    220600,
+    191929,
+    191933,
+    134592,
+    175554,
+    185796,
+    128457,
+    126412,
+    175568,
+    134610,
+    148947,
+    370137,
+    181732,
+    151018,
+    165357,
+    62962,
+    241140,
+    169461,
+    294389,
+    62964,
+    132600,
+    302584,
+    153081,
+    169464,
+    93693,
+    79368,
+    110092,
+    194071,
+    101911,
+    146973,
+    118306,
+    95781,
+    134694,
+    230951,
+    171564,
+    198192,
+    175673,
+    190010,
+    116290,
+    157258,
+    50766,
+    153169,
+    218710,
+    196187,
+    138844,
+    101983,
+    165475,
+    101995,
+    128627,
+    247414,
+    177786,
+    97922,
+    147079,
+    124553,
+    226956,
+    151182,
+    136851,
+    175768,
+    138907,
+    106141,
+    167589,
+    136870,
+    192169,
+    114347,
+    192174,
+    179891,
+    83638,
+    181949,
+    126668,
+    138961,
+    190165,
+    147158,
+    161501,
+    83678,
+    255713,
+    124643,
+    153319,
+    241390,
+    235247,
+    237298,
+    114426,
+    143108,
+    110341,
+    179972,
+    87819,
+    241422,
+    276240,
+    235283,
+    106271,
+    102175,
+    155430,
+    237350,
+    85811,
+    249662,
+    120641,
+    63302,
+    251718,
+    173894,
+    118611,
+    204632,
+    253789,
+    147293,
+    100195,
+    165738,
+    126827,
+    106355,
+    253814,
+    124793,
+    120702,
+    165758,
+    169854,
+    118658,
+    149386,
+    264078,
+    61330,
+    274324,
+    292758,
+    247709,
+    149409,
+    141220,
+    151462,
+    114604,
+    163765,
+    161732,
+    92100,
+    145352,
+    264139,
+    200652,
+    208846,
+    202703,
+    159701,
+    147418,
+    161759,
+    85989,
+    149488,
+    178162,
+    159732,
+    79861,
+    196602
+  ],
+  "efficiency_metrics": {},
+  "unique_consultant_count": 485,
+  "efficiency_analysis": {
+    "current_approach": {
+      "total_consultants": 13487,
+      "procedure_ids_tested": 500,
+      "total_requests": 6743500,
+      "estimated_time_hours": 1873.1944444444443,
+      "successful_requests": 134870
+    },
+    "search_approach": {
+      "procedures_tested": 1,
+      "total_requests": 49,
+      "estimated_time_hours": 0.01361111111111111,
+      "consultants_found": 485,
+      "unique_consultants": 485,
+      "average_consultants_per_procedure": 485.0
+    },
+    "projected_full_coverage": {
+      "estimated_procedures": 1000,
+      "estimated_total_consultants": 485000.0,
+      "estimated_total_requests": 25000,
+      "estimated_time_hours": 6.944444444444445
+    },
+    "efficiency_improvement": {
+      "request_reduction_factor": 137622.44897959183,
+      "time_savings_hours": 1873.1808333333333,
+      "coverage_ratio": 0.035960554608141175
+    }
+  }
+}

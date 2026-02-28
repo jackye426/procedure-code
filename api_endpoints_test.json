@@ -1,0 +1,91 @@
+{
+  "test_timestamp": "2025-09-23 20:30:08",
+  "tested_procedure_id": 7,
+  "json_api_endpoints": {
+    "search_json": {
+      "status": 500,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_search": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_consultants": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "search_api": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "consultants_api": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "data_search": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "v1_search": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "v2_search": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  },
+  "ajax_endpoints": {
+    "ajax_search": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "ajax_consultants": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "search_ajax": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_ajax": {
+      "status": 404,
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  },
+  "post_endpoints": {
+    "search_post": {
+      "status": 200,
+      "method": "POST",
+      "data_format": "JSON",
+      "is_json": false,
+      "response_size": 48070,
+      "is_html": true,
+      "has_consultants": true
+    },
+    "api_search_post": {
+      "status": 404,
+      "method": "POST",
+      "data_format": "JSON",
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "api_consultants_post": {
+      "status": 404,
+      "method": "POST",
+      "data_format": "JSON",
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "search_api_post": {
+      "status": 404,
+      "method": "POST",
+      "data_format": "JSON",
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    },
+    "ajax_search_post": {
+      "status": 404,
+      "method": "POST",
+      "data_format": "JSON",
+      "error": "<!doctype html> <html lang=en> <head> <meta charset=utf-8> <meta content=\"width=device-width,initial-scale=1\" name=viewport> <meta content=#333333 name=theme-color> <base href=\"/\"> <link rel=styleshee"
+    }
+  }
+}
